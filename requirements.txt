@@ -1,0 +1,13 @@
+langchain 
+langchain-community 
+langgraph
+langchain-ollama
+langchain-google-gemini
+ipython
+unstructured
+langchain-core
+langchain-huggingface 
+transformers 
+torch
+langchain_chroma
+sentence-transformers
